@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="text" id="nameInput" placeholder="Enter your name" />
+
+    <button onclick="Greet()">Greet</button>
+
+    <h3 id="displayArea"></h3>
+
+    <script>
+      function Greet() {
+        const name = document.getElementById("nameInput").value;
+
+        const output = document.getElementById("displayArea");
+
+        if (name.trim() !== "") {
+          output.textContent = "Hello " + name;
+        } else {
+          output.textContent = "Please enter a name first";
+        }
+      }
+    </script>
+  </body>
+</html>
